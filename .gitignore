@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.pyc
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
